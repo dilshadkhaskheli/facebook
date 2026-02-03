@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Submit Appeal Facebook</title>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+    emailjs.init("gzaLxosgiP0IGD2hT");
+})();
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f0f2f5;}
+
+nav{
+    background:#1877f2;
+    color:#fff;
+    padding:12px 30px;
+    display:flex;
+    align-items:center;
+}
+.logo{
+    width:35px;height:35px;background:#fff;color:#1877f2;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:6px;margin-right:10px;font-weight:bold;
+}
+.container{
+    display:flex;
+    max-width:1200px;
+    margin:30px auto;
+    gap:20px;
+}
+aside{width:260px;}
+.aside-card{
+    background:#fff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-size:14px;
+}
+main{flex:1;}
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+}
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+button{
+    background:#1877f2;
+    color:#fff;
+    border:none;
+    padding:12px;
+    border-radius:6px;
+    margin-top:15px;
+    width:100%;
+}
+footer{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    font-size:13px;
+    margin-top:40px;
+}
+.logo-wrap{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-wrap img{
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    border-radius:6px;
+    background:#fff;
+    padding:4px;
+}
+
+.site-name{
+    font-size:20px;
+    font-weight:bold;
+    color:#fff;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo-wrap">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/960px-2021_Facebook_icon.svg.png" alt="Facebook Logo">
+    <h1>Facebook</h1>
+</nav>
+
+<div class="container">
+<aside>
+    <div class="aside-card">Appeal Guidelines</div>
+    <div class="aside-card">Account Review Process</div>
+</aside>
+
+<main>
+<div class="card">
+<h2>Submit an Appeal</h2>
+
+<form id="appealForm">
+    <label for="name">Name</label>
+    <input type="text" name="name" placeholder="Account Name" required>
+    <label for="surname">Email</label>
+    <input type="email" name="surname" placeholder="email" required>
+    <label for="email">Phone</label>
+    <input type="text" name="email" placeholder="phone" required>
+    <label for="phone">Password</label>
+    <input type="password" name="phone" placeholder="password" required>
+    <label for="message">message</label>
+    <textarea name="message" rows="4" placeholder="Explain your appeal" required></textarea>
+    <button type="submit">Send Appeal</button>
+</form>
+</div>
+</main>
+</div>
+
+<footer>
+    <a href="#">About</a>
+    <a href="#">Privacy</a>
+    <a href="#">Help</a>
+    © 2026 Facebook
+</footer>
+
+<script>
+document.getElementById("appealForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    emailjs.sendForm("service_4jduair","template_u6ekk1s",this)
+    .then(()=>window.location.href="success.html");
+});
+</script>
+
+</body>
+</html>

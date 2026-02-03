@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Account Suspended | ConnectWorld</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f0f2f5;}
+
+/* NAVBAR */
+nav{
+    background:#1877f2;
+    color:#fff;
+    padding:12px 30px;
+    display:flex;
+    align-items:center;
+}
+.logo{
+    width:35px;
+    height:35px;
+    background:#fff;
+    color:#1877f2;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    margin-right:10px;
+}
+nav h1{font-size:20px;}
+
+/* LAYOUT */
+.container{
+    display:flex;
+    max-width:1200px;
+    margin:30px auto;
+    gap:20px;
+}
+aside{
+    width:260px;
+}
+.aside-card{
+    background:#fff;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:8px;
+    font-size:14px;
+    color:#555;
+}
+
+/* MAIN */
+main{
+    flex:1;
+}
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+}
+.card h2{color:#1877f2;margin-bottom:10px;}
+.btn{
+    background:#1877f2;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    font-size:13px;
+    color:#666;
+    margin-top:40px;
+}
+footer a{
+    margin:0 8px;
+    text-decoration:none;
+    color:#1877f2;
+}
+.logo-wrap{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-wrap img{
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    border-radius:6px;
+    background:#fff;
+    padding:4px;
+}
+
+.site-name{
+    font-size:20px;
+    font-weight:bold;
+    color:#fff;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo-wrap">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/960px-2021_Facebook_icon.svg.png" alt="Facebook Logo">
+    <h1>Facebook</h1>
+</nav>
+
+<div class="container">
+    <aside>
+        <div class="aside-card">Community Guidelines</div>
+        <div class="aside-card">Account Security Tips</div>
+        <div class="aside-card">Help Center</div>
+    </aside>
+
+    <main>
+        <div class="card">
+            <h2>Account Suspended</h2>
+            <p>
+                We suspended your Facebook account due to a violation
+                of our Community Guidelines.
+            </p>
+            <p>
+                If you believe this action was taken in error, you may submit an appeal.
+            </p>
+
+            <button class="btn" onclick="location.href='appeal.html'">
+                Submit Appeal
+            </button>
+        </div>
+    </main>
+</div>
+
+<footer>
+    <a href="#">About</a>
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Help</a>
+    © 2026 Facebook
+</footer>
+
+</body>
+</html>
